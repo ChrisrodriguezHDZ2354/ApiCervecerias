@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Brewery Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍺 Open Brewery Explorer</h1>
+    <div>
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Buscar cervecería por nombre..."
+      >
+      <button id="searchBtn">Buscar</button>
+    </div>
+  </header>
+  <main>
+    <section id="list-section">
+      <div id="breweries"></div>
+
+      <div class="pagination">
+        <button id="prevBtn">Anterior</button>
+        <button id="nextBtn">Siguiente</button>
+      </div>
+    </section>
+    <section id="detail-section" class="hidden">
+      <button id="backBtn">← Volver</button>
+      <div id="brewery-detail"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
